@@ -1,0 +1,7 @@
+{
+  "name": "WO-Tracker",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue-vite"
+}
